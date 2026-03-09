@@ -1,0 +1,17 @@
+{
+  "name": "employee-manager",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js"
+  },
+  "dependencies": {
+    "@wedevs/plugin-ui": "git+https://github.com/getdokan/plugin-ui.git",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.0.0"
+  }
+}
